@@ -1,0 +1,32 @@
+{
+  "name": "portfolio-jonathan-gandra",
+  "version": "1.0.0",
+  "description": "Portfólio de Jonathan Gandra",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "portfolio",
+    "nodejs",
+    "express"
+  ],
+  "author": "Jonathan Gandra",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "nodemailer": "^6.9.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jonsntsdev/portifolio2.0.git"
+  },
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/jonsntsdev/portifolio2.0/issues"
+  },
+  "homepage": "https://github.com/jonsntsdev/portifolio2.0#readme"
+}

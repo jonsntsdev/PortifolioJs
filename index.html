@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jonathan Gandra - Portfólio</title>
+    <link rel="icon" type="image/png" href="fotos/favicon-16x16.png">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navegação -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#inicio" class="logo">Jonathan Gandra</a>
+            <ul class="nav-links">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#skills">Habilidades</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <button id="theme-toggle" class="theme-toggle" aria-label="Alternar tema">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Olá, eu sou <span class="highlight">Jonathan Gandra</span></h1>
+                <h2>Desenvolvedor Junior</h2>
+                <p>Criando soluções digitais inovadoras e experiências memoráveis</p>
+                <div class="hero-buttons">
+                    <a href="#projetos" class="btn btn-primary">Ver Projetos</a>
+                    <a href="#contato" class="btn btn-secondary">Contato</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="profile-image">
+                    <img src="fotos/jonIA.jpeg" alt="Jonathan Gandra">
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre Section -->
+    <section id="sobre" class="section">
+        <div class="container">
+            <h2 class="section-title">Sobre Mim</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Olá! Sou um profissional apaixonado por tecnologia e inovação. Estou no início da minha carreira como desenvolvedor e busco sempre aprender novas tecnologias para criar soluções que agreguem valor aos projetos.</p>
+                    <p>Minha abordagem combina criatividade com tecnologia para entregar resultados que superam expectativas.</p>
+                    <div class="about-info">
+                        <div class="info-item">
+                            <i class="fas fa-calendar"></i>
+                            <span>Experiência: 1+ ano</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-map-marker"></i>
+                            <span>Localização: Brasil</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>Email: jonathangandra18@gmail.com</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projetos Section -->
+    <section id="projetos" class="section">
+        <div class="container">
+            <h2 class="section-title">Meus Projetos</h2>
+            <div class="projects-grid">
+            </div>
+        </div>
+    </section>
+
+    <!-- Habilidades Section -->
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title">Habilidades</h2>
+            <div class="skills-cards">
+                <!-- HTML Card -->
+                <div class="flip-card" data-skill="html">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <i class="fab fa-html5"></i>
+                            <h3>HTML</h3>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3>HTML</h3>
+                            <p>Iniciante</p>
+                            <div class="skill-bar-minimal">
+                                <div class="skill-bar-fill" style="width: 40%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CSS Card -->
+                <div class="flip-card" data-skill="css">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <i class="fab fa-css3-alt"></i>
+                            <h3>CSS</h3>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3>CSS</h3>
+                            <p>Iniciante</p>
+                            <div class="skill-bar-minimal">
+                                <div class="skill-bar-fill" style="width: 40%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- JavaScript Card -->
+                <div class="flip-card" data-skill="javascript">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <i class="fab fa-js"></i>
+                            <h3>JavaScript</h3>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3>JavaScript</h3>
+                            <p>Iniciante</p>
+                            <div class="skill-bar-minimal">
+                                <div class="skill-bar-fill" style="width: 35%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Node.js Card -->
+                <div class="flip-card" data-skill="nodejs">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <i class="fab fa-node-js"></i>
+                            <h3>Node.js</h3>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3>Node.js</h3>
+                            <p>Iniciante</p>
+                            <div class="skill-bar-minimal">
+                                <div class="skill-bar-fill" style="width: 25%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Python Card -->
+                <div class="flip-card" data-skill="python">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <i class="fab fa-python"></i>
+                            <h3>Python</h3>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3>Python</h3>
+                            <p>Iniciante</p>
+                            <div class="skill-bar-minimal">
+                                <div class="skill-bar-fill" style="width: 25%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- MySQL Card -->
+                <div class="flip-card" data-skill="mysql">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <i class="fas fa-database"></i>
+                            <h3>MySQL</h3>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3>MySQL</h3>
+                            <p>Iniciante</p>
+                            <div class="skill-bar-minimal">
+                                <div class="skill-bar-fill" style="width: 25%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Java Card -->
+                <div class="flip-card" data-skill="java">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <i class="fab fa-java"></i>
+                            <h3>Java</h3>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3>Java</h3>
+                            <p>Iniciante</p>
+                            <div class="skill-bar-minimal">
+                                <div class="skill-bar-fill" style="width: 20%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato Section -->
+    <section id="contato" class="section">
+        <div class="container">
+            <h2 class="section-title">Contato</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Vamos trabalhar juntos?</h3>
+                    <p>Entre em contato para discutirmos seu projeto ou oportunidade.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>jonathangandra18@gmail.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker"></i>
+                            <span>Minas Gerais, Brasil</span>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://github.com/jonsntsdev" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/jonsntss/" target="_blank"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://instagram.com/jon.sntss" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://x.com/santinzyy" target="_blank"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" name="nome" placeholder="Seu Nome" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="Seu Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" name="assunto" placeholder="Assunto" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="mensagem" rows="5" placeholder="Sua Mensagem" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Enviar Mensagem</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Jonathan Gandra. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast"></div>
+
+    <script src="Javascript/script.js"></script>
+</body>
+</html>
+    
